@@ -1,0 +1,164 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f7f7f3;
+    color: #222;
+}
+
+header {
+    background: #203c2e;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+header input {
+    padding: 12px;
+    width: 40%;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 18px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+header button {
+    background: #dce9dc;
+}
+
+nav {
+    padding: 18px;
+    text-align: center;
+    background: white;
+}
+
+nav button {
+    background: #315b45;
+    color: white;
+    margin: 5px;
+}
+
+.banner {
+    background: linear-gradient(120deg, #dce9dc, #a9c4ad);
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.banner h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    margin-bottom: 25px;
+}
+
+.banner a {
+    background: #203c2e;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+}
+
+main {
+    padding: 45px 5%;
+}
+
+main h2 {
+    margin-bottom: 20px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #0001;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin: 12px 0;
+}
+
+.card p {
+    margin: 8px 0;
+}
+
+.card button {
+    width: 100%;
+    background: #315b45;
+    color: white;
+    margin-top: 10px;
+}
+
+.cart-section {
+    background: white;
+    padding: 35px 5%;
+    margin: 30px 5%;
+    border-radius: 10px;
+}
+
+.cart-section button {
+    background: #315b45;
+    color: white;
+    margin-top: 15px;
+}
+
+.cart-item {
+    padding: 12px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+footer {
+    background: #203c2e;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+@media(max-width: 800px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 500px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    header input {
+        width: 100%;
+    }
+
+    .banner h2 {
+        font-size: 28px;
+    }
+}
